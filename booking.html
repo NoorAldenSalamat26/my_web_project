@@ -1,0 +1,165 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>الحجوزات | كافيه كيان</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <header class="topbar">
+        <div class="container nav-wrap">
+            <div class="brand"><i>Kayan Coffee</i></div>
+            <nav>
+                <ul>
+                    <li><a href="index.html#about">عن الكافيه</a></li>
+                    <li><a href="index.html#menu">قائمة المشروبات</a></li>
+                    <li><a href="index.html#gallery">معرض الصور</a></li>
+                    <li><a href="index.html#contact">تواصل معنا</a></li>
+                    <li><a href="booking.html">الحجوزات</a></li>
+                </ul>
+            </nav>
+        </div>
+    </header>
+
+    <main>
+        <section class="booking-page">
+            <div class="container booking-shell">
+                <div class="booking-card">
+                    <div class="booking-intro">
+                        <h2>حجز طاولة</h2>
+                        <p>اختر اليوم والوقت المناسب لك، وسنقوم بالتأكيد فوراً على طلب الحجز.</p>
+                    </div>
+
+                    <div class="booking-order-summary" id="bookingOrderSummary">
+                        <h3>طلبك الحالي</h3>
+                        <div id="bookingSummaryList" class="booking-summary-list"></div>
+                        <div class="booking-summary-total">
+                            <span>الإجمالي</span>
+                            <strong id="bookingSummaryTotal">0 دولار</strong>
+                        </div>
+                    </div>
+
+                    <form class="booking-form" id="bookingForm">
+                        <label for="booking-name">الاسم</label>
+                        <input type="text" id="booking-name" name="booking-name" placeholder="اكتب اسمك الكامل" required>
+
+                        <label for="booking-phone">رقم الهاتف</label>
+                        <input type="tel" id="booking-phone" name="booking-phone" placeholder="9665xxxxxxxx" required>
+
+                        <div class="form-row">
+                            <div>
+                                <label for="booking-date">تاريخ الحجز</label>
+                                <input type="date" id="booking-date" name="booking-date" required>
+                            </div>
+                            <div>
+                                <label for="booking-time">الوقت</label>
+                                <input type="time" id="booking-time" name="booking-time" required>
+                            </div>
+                        </div>
+
+                        <label for="booking-guests">عدد الأشخاص</label>
+                        <select id="booking-guests" name="booking-guests" required>
+                            <option value="2">شخصان</option>
+                            <option value="4">4 أشخاص</option>
+                            <option value="6">6 أشخاص</option>
+                            <option value="8">8 أشخاص</option>
+                            <option value="10">10 أشخاص</option>
+                        </select>
+
+                        <label for="booking-notes">ملاحظات إضافية</label>
+                        <textarea id="booking-notes" name="booking-notes" rows="4" placeholder="هل تريد طاولة بالقرب من النافذة أو في الداخل؟"></textarea>
+
+                        <button type="submit" class="primary-btn">تأكيد الحجز</button>
+                        <p class="booking-success" id="bookingSuccess" aria-live="polite"></p>
+                    </form>
+                </div>
+
+                <div class="booking-visual">
+                    <span class="badge">احجز طاولتك الآن</span>
+                    <h1>قهوة دافئة، وأجواء هادئة، وحجز سهل</h1>
+                    <p>استمتع بإقامة مريحة في كافيه كيان، وخصّص جدولك الخاص مع أجواء مميزة.</p>
+
+                    <div class="booking-features">
+                        <div class="feature-mini">
+                            <strong>09:00 - 23:00</strong>
+                            <span>ساعات الخدمة</span>
+                        </div>
+                        <div class="feature-mini">
+                            <strong>12 مقعد</strong>
+                            <span>أماكن داخلية</span>
+                        </div>
+                        <div class="feature-mini">
+                            <strong>VIP</strong>
+                            <span>طاولات مميزة</span>
+                        </div>
+                    </div>
+
+                    <div class="table-status-panel">
+                        <div class="table-status-header">
+                            <h3>قائمة الطاولات</h3>
+                            <span>الحالة</span>
+                        </div>
+
+                        <div class="table-status-grid">
+                            <button type="button" class="table-item available table-choice is-selected" data-table="طاولة 1">
+                                <span>طاولة 1</span>
+                                <small>متاحة</small>
+                            </button>
+                            <button type="button" class="table-item reserved table-choice" data-table="طاولة 2" disabled>
+                                <span>طاولة 2</span>
+                                <small>محجوزة</small>
+                            </button>
+                            <button type="button" class="table-item available table-choice" data-table="طاولة 3">
+                                <span>طاولة 3</span>
+                                <small>متاحة</small>
+                            </button>
+                            <button type="button" class="table-item reserved table-choice" data-table="VIP 1" disabled>
+                                <span>VIP 1</span>
+                                <small>محجوزة</small>
+                            </button>
+                            <button type="button" class="table-item available table-choice" data-table="VIP 2">
+                                <span>VIP 2</span>
+                                <small>متاحة</small>
+                            </button>
+                            <button type="button" class="table-item available table-choice" data-table="مجموعة 6">
+                                <span>مجموعة 6</span>
+                                <small>متاحة</small>
+                            </button>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <footer class="offers-footer">
+        <div class="container offers-footer-inner">
+            <div class="offers-header">
+                <span class="badge">آخر العروض</span>
+                <h3>عروض خاصة لهذا الأسبوع</h3>
+            </div>
+
+            <div class="offers-grid">
+                <div class="offer-card">
+                    <span>عرض اليوم</span>
+                    <strong>قهوة + كيك</strong>
+                    <small>خصم 20%</small>
+                </div>
+                <div class="offer-card">
+                    <span>عرض VIP</span>
+                    <strong>طاولة مميزة</strong>
+                    <small>حجز مع شاي مجاني</small>
+                </div>
+                <div class="offer-card">
+                    <span>عرض العائلة</span>
+                    <strong>4 مشروبات</strong>
+                    <small>خصم إضافي عند الحجز</small>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>

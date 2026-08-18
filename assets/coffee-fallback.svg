@@ -1,0 +1,36 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 600" role="img" aria-labelledby="title desc">
+  <title id="title">Coffee shop illustration</title>
+  <desc id="desc">A warm coffee cup on a wooden table.</desc>
+  <defs>
+    <linearGradient id="bg" x1="0" x2="1">
+      <stop offset="0%" stop-color="#f1e3d4"/>
+      <stop offset="100%" stop-color="#e7d0b1"/>
+    </linearGradient>
+    <linearGradient id="cup" x1="0" x2="1">
+      <stop offset="0%" stop-color="#f9f4ef"/>
+      <stop offset="100%" stop-color="#e8d8c7"/>
+    </linearGradient>
+    <linearGradient id="steam" x1="0" x2="0">
+      <stop offset="0%" stop-color="#8a5b3c" stop-opacity="0.28"/>
+      <stop offset="100%" stop-color="#8a5b3c" stop-opacity="0"/>
+    </linearGradient>
+  </defs>
+  <rect width="900" height="600" fill="url(#bg)"/>
+  <rect x="0" y="450" width="900" height="150" fill="#b77a4a" opacity="0.25"/>
+  <g opacity="0.9">
+    <path d="M200 250C160 220 150 180 190 150C230 120 280 140 315 175C350 210 345 255 315 290C280 330 215 315 200 250Z" fill="url(#steam)"/>
+    <path d="M255 230C228 190 240 160 270 140C295 122 330 130 358 160C395 200 392 246 362 280C265 290 270 265 255 230Z" fill="url(#steam)" opacity="0.5"/>
+  </g>
+  <g>
+    <ellipse cx="450" cy="440" rx="230" ry="38" fill="#7a4d2d" opacity="0.2"/>
+    <path d="M235 240H610C635 240 655 260 655 285V340C655 400 611 450 550 450H350C289 450 245 400 245 340V285C245 260 265 240 290 240H235Z" fill="url(#cup)"/>
+    <path d="M650 290H700C725 290 745 310 745 335C745 395 693 440 635 440H610V285C610 282 613 290 650 290Z" fill="#d1a77b"/>
+    <path d="M655 295H690C706 295 719 308 719 324C719 365 679 399 635 399H620V300C620 298 623 295 655 295Z" fill="#b57b4b"/>
+    <path d="M270 250H590C606 250 620 264 620 280V335C620 375 590 404 550 404H310C270 404 240 375 240 335V280C240 264 254 250 270 250Z" fill="#f5f0ea"/>
+    <path d="M305 273H555C568 273 578 283 578 295V332C578 358 555 379 528 379H332C305 379 282 358 282 332V295C282 283 292 273 305 273Z" fill="#7b4f33"/>
+    <path d="M440 285C465 277 493 287 505 310C517 333 505 359 476 373C448 387 411 382 391 360C373 340 374 309 394 296C405 289 424 284 440 285Z" fill="#c9864d"/>
+    <path d="M448 276C474 274 498 283 510 304C522 327 516 351 499 367C484 381 458 390 433 385C402 379 378 348 380 318C382 295 405 279 448 276Z" fill="#f0d3a2" opacity="0.9"/>
+    <path d="M332 294C355 284 382 287 401 301C416 312 426 331 421 350C416 369 397 382 377 387C328 399 279 371 279 331C279 314 297 304 332 294Z" fill="#d8a665" opacity="0.8"/>
+    <path d="M415 286C430 279 447 279 461 284C476 291 489 304 488 318C487 343 454 363 424 355C393 348 382 319 393 303C399 295 407 290 415 286Z" fill="#f7ebd9"/>
+  </g>
+</svg>
